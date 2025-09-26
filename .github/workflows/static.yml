@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YeniAffiliate - Demo Template</title>
+  <meta name="description" content="Affiliate / bonus siteleri listesi — demo template" />
+  <style>
+    :root{
+      --brand:#0b84ff;
+      --accent:#ff6b6b;
+      --bg:#1e3aff;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#071022);color:#e6eef6}
+
+    /* TELEGRAM BUTONLAR */
+    .telegram-buttons {
+      display:flex;
+      gap:10px;
+      justify-content:center;
+      padding:12px;
+      position: sticky;
+      top:0;
+      z-index:9999;
+      background: linear-gradient(180deg,#071022,#1e3aff);
+    }
+    .telegram-buttons a {
+      padding:10px 18px;
+      border-radius:10px;
+      font-weight:700;
+      text-decoration:none;
+      color:white;
+      transition: all 0.3s;
+      box-shadow: 0 0 10px rgba(255,255,255,0.3);
+    }
+    .telegram-buttons a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(255,255,255,0.7);
+    }
+    .sohbet { background: linear-gradient(90deg,#ff6b6b,#ff3f3f);}
+    .duyuru { background: linear-gradient(90deg,#ffd700,#ffa500); color:#02121f;}
+    .marketing { background: linear-gradient(90deg,#00ff99,#00cc66); color:#02121f;}
+
+    /* HOŞGELDİN MESAJI */
+    .welcome-msg {
+      text-align: center;
+      font-size: 60px;
+      font-weight: 900;
+      color: #ff6b6b;
+      margin: 20px 0;
+      text-shadow: 0 0 10px #ff6b6b, 0 0 20px #ff3f3f;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      0% { text-shadow: 0 0 10px #ff6b6b, 0 0 20px #ff3f3f; }
+      50% { text-shadow: 0 0 20px #ff6b6b, 0 0 30px #ff3f3f; }
+      100% { text-shadow: 0 0 30px #ff6b6b, 0 0 40px #ff3f3f; }
+    }
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid rgba(255,255,255,0.04)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700}
+    .title{font-size:18px;font-weight:700}
+    .subtitle{font-size:12px;color:var(--muted)}
+
+    .container{max-width:1100px;margin:28px auto;padding:0 18px}
+
+    .grid{display:flex;flex-direction:column;gap:14px;}
+    .card{background:var(--card);padding:16px;border-radius:var(--radius);display:flex;flex-direction:column;gap:10px;
+      border: 2px solid transparent; box-shadow: 0 0 10px rgba(255,255,255,0.1); position: relative; overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: -50%; left: -50%;
+      width: 200%; height: 200%;
+      background: linear-gradient(45deg, rgba(255,255,255,0.2), rgba(255,255,255,0.05), rgba(255,255,255,0.2));
+      transform: rotate(0deg);
+      animation: shine 3s linear infinite;
+    }
+    @keyframes shine { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    .card:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(255,255,255,0.6),0 0 50px rgba(255,105,180,0.5); border:2px solid #ff69b4; }
+
+    .card .row{display:flex;align-items:center;gap:10px}
+    .favicon{width:46px;height:46px;border-radius:8px;background:#071522;display:flex;align-items:center;justify-content:center;font-weight:700}
+    .card h3{margin:0;font-size:16px}
+    .meta{font-size:12px;color:var(--muted)}
+    .actions{margin-top:8px;display:flex;gap:8px}
+    .actions a{flex:1;text-decoration:none;padding:10px;border-radius:10px;text-align:center;font-weight:700}
+    .visit{background:linear-gradient(90deg,var(--brand),#53b0ff);color:#02121f}
+    .bonus{background:linear-gradient(90deg,var(--accent),#ff9b9b);color:#201010}
+
+    footer{max-width:1100px;margin:28px auto;padding:18px;text-align:center;color:var(--muted)}
+
+    .chips{display:flex;gap:8px;flex-wrap:wrap}
+    .chip{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px}
+
+    @media (max-width:600px){.brand .title{font-size:14px}.logo{width:40px;height:40px}}
+  </style>
+</head>
+<body>
+
+  <!-- TELEGRAM BUTONLAR -->
+  <div class="telegram-buttons">
+    <a class="sohbet" href="https://t.me/RuzgarCasinoSohbet" target="_blank">TELEGRAM SOHBET</a>
+    <a class="duyuru" href="https://t.me/RuzgarCasinoDuyuru" target="_blank">TELEGRAM DUYURU</a>
+    <a class="marketing" href="https://t.me/Ruzgarking" target="_blank">TELEGRAM MARKETING</a>
+  </div>
+
+  <!-- HOŞGELDİNİZ MESAJI -->
+  <div class="welcome-msg">RÜZGAR CASINO HOŞ GELDİNİZ</div>
+
+  <main class="container">
+    <section class="grid" id="list"></section>
+
+  <script>
+    let items = [
+      {id:1,title:'ASYABAHİS',desc:'250TL HEDİYE DENEME BONUSU',url:'https://t2m.io/abruzgar',bonusUrl:'https://t2m.io/abruzgar',tags:['VİP SPONSOR'],sponsor:false,img:'https://i.postimg.cc/dt3bFqm6/asya.jpg'},
+      {id:2,title:'LORDPALACE CASİNO',desc:'250TL DENEME BONUSU',url:'https://tinyurl.com/9tsfyzf3?btag=2533090',bonusUrl:'https://tinyurl.com/9tsfyzf3?btag=2533090',tags:['VİP SPONSOR'],sponsor:true,img:'https://i.postimg.cc/gJ9zXx4G/LORD.jpg'},
+      {id:3,title:'MORBET',desc:'%100 İLK YATIRIM İADE BONUSU',url:'http://partnermorbet.com/p/Ruzgarcasino',bonusUrl:'http://partnermorbet.com/p/Ruzgarcasino',tags:['SPONSOR'],sponsor:true,img:'https://i.postimg.cc/52wndGGp/mor.jpg'},
+      {id:4,title:'SÜRATBET',desc:'333 FREESPİN DENEME BONUSU',url:'https://t2m.io/csnruzgar',bonusUrl:'https://t2m.io/csnruzgar',tags:['SPONSOR'],sponsor:true,img:'https://i.postimg.cc/W1W6vv8G/S-RAT.jpg'},
+      {id:5,title:'EYFELCASİNO',desc:'150 FREEBET - FREESPİN DENEME BONUSU',url:'https://www.eyfelcasinoo.com/affiliates/?btag=2474222',bonusUrl:'https://www.eyfelcasinoo.com/affiliates/?btag=2474222',tags:['SPONSOR'],sponsor:true,img:'https://i.postimg.cc/fTD63zvY/eyfel.jpg'}
+    ];
+
+    const listEl = document.getElementById('list');
+
+    function render(itemsToRender){
+      listEl.innerHTML='';
+      itemsToRender.forEach(it=>{
+        const card = document.createElement('article');
+        card.className='card';
+        card.innerHTML = `
+          <div class="row">
+            <div class="favicon">
+              ${it.img ? `<img src="${it.img}" alt="${it.title}" style="width:100%;height:100%;border-radius:8px;">` : it.title.slice(0,2).toUpperCase()}
+            </div>
+            <div style="flex:1">
+              <h3>${it.title}</h3>
+              <div class="meta">${it.desc} • ${it.tags.join(', ')}</div>
+            </div>
+            <div style="text-align:right">
+              ${it.sponsor?'<div class="chip">Sponsor</div>':''}
+            </div>
+          </div>
+          <div class="actions">
+            <a class="visit" href="${it.url}" target="_blank" rel="noopener">Siteye Git</a>
+            <a class="bonus" href="${it.bonusUrl}" target="_blank" rel="noopener">Bonus Al</a>
+          </div>
+        `;
+        listEl.appendChild(card);
+      })
+    }
+
+    render(items);
+  </script>
+</body>
+</html>
